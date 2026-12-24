@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.blend1
+*.log
+olympus_bridge.json
+olympus_blender_bridge.json
+OlympusBridgeExports/
+OlympusBridgeAssets/

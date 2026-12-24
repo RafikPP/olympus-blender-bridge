@@ -1,3 +1,5 @@
+![Olympus Blender Bridge](assets/banner.svg)
+
 # Olympus Blender Bridge
 
 A Blender-based scene editing and asset authoring bridge for Olympus Engine.
